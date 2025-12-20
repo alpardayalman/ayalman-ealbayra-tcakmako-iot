@@ -4,6 +4,7 @@ metadata:
   name: playground-svc
   namespace: dev
 spec:
+  type: LoadBalancer
   ports:
   - protocol: TCP
     port: 8888
